@@ -1,0 +1,3 @@
+﻿  pr2_sp_KMA.cpp
+C:\Users\DNS\OneDrive\Рабочий стол\Доделывать\pr2_sp_KMA\pr2_sp_KMA.cpp(9,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  pr2_sp_KMA.vcxproj -> C:\Users\DNS\OneDrive\Рабочий стол\Доделывать\pr2_sp_KMA\x64\Debug\pr2_sp_KMA.exe
